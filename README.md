@@ -28,32 +28,29 @@
 <td valign="top">
 
 ```
-JeromeBenoitReveau -------------------------
-Company: .................... Doctolib
+JeromeBenoitReveau -------------------------------------------------
+Company: .................................................. Doctolib
 Role: ....................... Staff Product Designer - Design System
-Team: ....................... Design Excellence Team (DEX)
 
-Languages.Design: ........... Figma, Storybook
-Languages.Programming: ...... HTML, CSS, TypeScript, JSON
-Languages.Real: ............. French, English
+Languages ----------------------------------------------------------
+Languages.Design: ................................. Figma, Storybook
+Languages.Programming: ................. HTML, CSS, TypeScript, JSON
+Languages.Real: .................................... French, English
 
-Skills -------------------------------------
-. Design Systems
-. AI native workflows
-. Design tokens
-. Accessibility
-. Product Design
-. Design Ops
-. User Research
+Skills -------------------------------------------------------------
+Skills.SoftSkills: ................ Governance, Adoption, Mentorship
+Skills.HardSkills: ......... Design Systems, Tokens, AI native, a11y
 
-Hobbies: .................... Ukulele, running, tennis
+Hobbies ------------------------------------------------------------
+Hobbies.Software: .................................. PWA development
+Hobbies.Hardware: ......................... Ukulele, running, tennis
 
-Contact ------------------------------------
-Email.Work: ................. jerome.benoit@doctolib.com
-Email.Personal: ............. benoitjerome83@gmail.com
-Location: ................... Caen, Normandy, France
-Linkedin: ................... /jeromebenoitdesigner
-Medium: ..................... /@jeromebenoit
+Contact ------------------------------------------------------------
+Email.Work: ............................. jerome.benoit@doctolib.com
+Email.Personal: ........................... benoitjerome83@gmail.com
+Location: ................................... Caen, Normandy, France
+Linkedin: .................................... /jeromebenoitdesigner
+Medium: ............................................. /@jeromebenoit
 ```
 
 </td>
