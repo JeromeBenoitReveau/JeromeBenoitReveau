@@ -28,24 +28,24 @@
 <td valign="top">
 
 ```
-JeromeBenoitReveau -------------------------------------------------
+PROFILE ------------------------------------------------------------
 Company: .................................................. Doctolib
 Role: ....................... Staff Product Designer - Design System
 
-Languages ----------------------------------------------------------
+LANGUAGES ----------------------------------------------------------
 Languages.Design: ................................. Figma, Storybook
 Languages.Programming: ................. HTML, CSS, TypeScript, JSON
 Languages.Real: .................................... French, English
 
-Skills -------------------------------------------------------------
+SKILLS -------------------------------------------------------------
 Skills.SoftSkills: ................ Governance, Adoption, Mentorship
 Skills.HardSkills: ......... Design Systems, Tokens, AI native, a11y
 
-Hobbies ------------------------------------------------------------
+HOBBIES ------------------------------------------------------------
 Hobbies.Software: .................................. PWA development
 Hobbies.Hardware: ......................... Ukulele, running, tennis
 
-Contact ------------------------------------------------------------
+CONTACT ------------------------------------------------------------
 Email.Work: ............................. jerome.benoit@doctolib.com
 Email.Personal: ........................... benoitjerome83@gmail.com
 Location: ................................... Caen, Normandy, France
